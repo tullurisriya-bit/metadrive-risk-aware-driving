@@ -1,0 +1,4 @@
+metadrive-simulator==0.4.3  # install from commit fe54b03
+numpy
+pandas
+pytest
