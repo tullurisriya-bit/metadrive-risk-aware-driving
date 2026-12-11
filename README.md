@@ -1,7 +1,7 @@
 # Safe Autonomous Driving in Dynamic Traffic: Controllers and a Risk-Aware Warning Monitor
 
 **ROB-GY 6323 Reinforcement Learning & Optimal Control (NYU Tandon), Fall 2026. Team project.**
-Team: Sai Sriya Tulluri, Stavan Christian, Grishma Balgi, Fatemeh Naeinian.
+
 
 We compared four driving controllers in the [MetaDrive](https://github.com/metadriverse/metadrive) simulator as traffic
 gets denser, and I built a **risk-aware warning monitor** that predicts crashes and tells a human when to take over.
