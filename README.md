@@ -19,9 +19,7 @@ Full 60 s video: [`media/controller_comparison_seed802.mp4`](media/controller_co
 - **Threshold study** from 1 s to 5 s, showing the trade-off between early warnings and false alarms.
 - **Presentation**: problem statement, results and the ethics section; comparison and warning videos.
 
-The four controllers were built and evaluated by the team: MPC by Fatemeh Naeinian, MPPI by Grishma Balgi, and the
-PPO and IDM integration by Stavan Christian. The PPO policy is **MetaDrive's publicly released pretrained PPO expert**;
-we integrated and evaluated it, we did not train it.
+The four controllers (MPC, MPPI, and the PPO and IDM integration) were built and evaluated by my teammates. The PPO policy is **MetaDrive's publicly released pretrained PPO expert**; we integrated and evaluated it, we did not train it.
 
 ---
 
@@ -123,7 +121,6 @@ emergency braking) and clear rules about who is responsible.**
 ## Repository layout
 
 ```
-docs/presentation_slides.pdf     Final presentation (team)
 media/                           Comparison video, warning clip and GIF, threshold table
 risk_monitor/
   risk_oversight/                Monitor code (geometry, TTC, road-departure time)
